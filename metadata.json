@@ -1,0 +1,7 @@
+{
+  "name": "MangáList Digital",
+  "description": "Uma plataforma moderna e intuitiva para catalogar e organizar sua coleção de mangás digitais com estética inspirada no universo anime.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
